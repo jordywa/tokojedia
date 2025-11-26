@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300;0,400;0,600;1,200&display=swap');
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+a:hover{
+    color: black;
+}
+
+#shopHeader:hover{
+    text-decoration: underline white;
+}
+
+textarea{
+    resize: none;
+}
+
+.bg-green{
+    background-color: #198754;
+}
+
+.bw-3{
+    border-width: 3px;
+}
+
+.border-green{
+    border-color: #198754;
+}
+
+.bg-green-light{
+    background-color: #59c392;
+}
+
+.logo-frame{
+    background-color: #FFFFFF;
+    border: solid 1px black;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.primary-color{
+    color: #198754;
+}
+
+.white-color{
+    color:#FFFFFF;
+}
+
+.grey-color{
+    color: #878787;
+}
+
+.main-font{
+    font-family: 'Hanken Grotesk', sans-serif;
+}
+
+.fw-thin{
+    font-weight: 100;
+}
+
+.text-noaccount{
+    color: #878787;
+    font-size: 13px;
+    width: 100%;
+    text-align: center;
+}
+
+.text-noaccount::before{
+    background-color: #878787;
+    content: "";
+    display: inline-block;
+    height: 1px;
+    position: relative;
+    vertical-align: middle;
+    width: 15%;
+    margin-right: 10px;
+}
+
+.text-noaccount::after {
+    background-color: #878787;
+    content: "";
+    display: inline-block;
+    height: 1px;
+    position: relative;
+    vertical-align: middle;
+    width: 15%;
+    margin-left: 10px;
+}
+
+.active{
+    border-bottom: solid 2px #198754;
+}
+
+.nav-link:hover{
+    border-bottom: solid 2px #198754;
+}
+
+.bottom-shadow{
+    box-shadow: 0 8px 6px -6px rgb(218, 218, 218);
+}
+
+
